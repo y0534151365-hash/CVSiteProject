@@ -1,0 +1,12 @@
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\bin\Debug\net8.0\GitHub.Service.deps.json
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\bin\Debug\net8.0\GitHub.Service.dll
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\bin\Debug\net8.0\GitHub.Service.pdb
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\GitHub.Service.csproj.AssemblyReference.cache
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\GitHub.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\GitHub.Service.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\GitHub.Service.AssemblyInfo.cs
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\GitHub.Service.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\GitHub.Service.dll
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\refint\GitHub.Service.dll
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\GitHub.Service.pdb
+C:\Users\user1\Desktop\תשפו\פרקטיקוד\CVSiteProject\GitHub.Service\obj\Debug\net8.0\ref\GitHub.Service.dll

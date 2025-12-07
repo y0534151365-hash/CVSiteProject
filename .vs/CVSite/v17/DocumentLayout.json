@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\portfolio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|solutionrelative:portfolio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\portfolio.api\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|solutionrelative:portfolio.api\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\portfolio.api\\portfolio.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|solutionrelative:portfolio.api\\portfolio.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CAF8FF4-F125-4E54-B7C3-30DC3B4C8494}|GitHub.Service\\GitHub.Service.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\github.service\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CAF8FF4-F125-4E54-B7C3-30DC3B4C8494}|GitHub.Service\\GitHub.Service.csproj|solutionrelative:github.service\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CAF8FF4-F125-4E54-B7C3-30DC3B4C8494}|GitHub.Service\\GitHub.Service.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\github.service\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CAF8FF4-F125-4E54-B7C3-30DC3B4C8494}|GitHub.Service\\GitHub.Service.csproj|solutionrelative:github.service\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\portfolio.api\\models\\repositorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|solutionrelative:portfolio.api\\models\\repositorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\portfolio.api\\portfolio.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|solutionrelative:portfolio.api\\portfolio.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\portfolio.api\\appsettings.qa.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|solutionrelative:portfolio.api\\appsettings.qa.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|c:\\users\\user1\\desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsiteproject\\portfolio.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20C7FD93-007A-4632-A737-D98D27943C05}|Portfolio.API\\Portfolio.API.csproj|solutionrelative:portfolio.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CachedGitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\GitHub.Service\\CachedGitHubService.cs",
+              "RelativeDocumentMoniker": "GitHub.Service\\CachedGitHubService.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\GitHub.Service\\CachedGitHubService.cs",
+              "RelativeToolTip": "GitHub.Service\\CachedGitHubService.cs",
+              "ViewState": "AQIAAG4AAAAAAAAAAAAiwIoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:01:01.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Portfolio.API.csproj",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Portfolio.API.csproj",
+              "RelativeDocumentMoniker": "Portfolio.API\\Portfolio.API.csproj",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Portfolio.API.csproj",
+              "RelativeToolTip": "Portfolio.API\\Portfolio.API.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T22:18:08.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Program.cs",
+              "RelativeDocumentMoniker": "Portfolio.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Program.cs",
+              "RelativeToolTip": "Portfolio.API\\Program.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAB4AAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:52:29.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Portfolio.API.http",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Portfolio.API.http",
+              "RelativeDocumentMoniker": "Portfolio.API\\Portfolio.API.http",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Portfolio.API.http",
+              "RelativeToolTip": "Portfolio.API\\Portfolio.API.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-01T21:52:22.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Portfolio.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\appsettings.Development.json",
+              "RelativeToolTip": "Portfolio.API\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T20:54:53.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\GitHub.Service\\GitHubService.cs",
+              "RelativeDocumentMoniker": "GitHub.Service\\GitHubService.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\GitHub.Service\\GitHubService.cs",
+              "RelativeToolTip": "GitHub.Service\\GitHubService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:51:17.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PortfolioController.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Controllers\\PortfolioController.cs",
+              "RelativeDocumentMoniker": "Portfolio.API\\Controllers\\PortfolioController.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Controllers\\PortfolioController.cs",
+              "RelativeToolTip": "Portfolio.API\\Controllers\\PortfolioController.cs",
+              "ViewState": "AQIAAGsAAAAAAAAAAAAiwHEAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:20:03.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RepositoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Models\\RepositoryDto.cs",
+              "RelativeDocumentMoniker": "Portfolio.API\\Models\\RepositoryDto.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\Models\\RepositoryDto.cs",
+              "RelativeToolTip": "Portfolio.API\\Models\\RepositoryDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:14:25.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.QA.json",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\appsettings.QA.json",
+              "RelativeDocumentMoniker": "Portfolio.API\\appsettings.QA.json",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05EA\u05E9\u05E4\u05D5\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSiteProject\\Portfolio.API\\appsettings.QA.json",
+              "RelativeToolTip": "Portfolio.API\\appsettings.QA.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T20:47:44.492Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
